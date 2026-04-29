@@ -1,0 +1,11 @@
+# Dependency folders (Ye GitHub pe nahi jayenge)
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# Sensitive info (Ye bhi hide ho jayegi)
+.env
+server/.env
+
+# Git ka apna folder (Automatically ignored but safe to keep)
+.git/
